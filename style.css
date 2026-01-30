@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f5f3ef;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  background: white;
+  padding: 60px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+h1 {
+  font-weight: 300;
+  letter-spacing: 3px;
+}
+
+p {
+  color: #666;
+  margin: 20px 0;
+}
+
+button {
+  background: none;
+  border: 1px solid #ccc;
+  padding: 10px 24px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: black;
+  color: white;
+}
